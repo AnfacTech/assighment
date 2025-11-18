@@ -1,0 +1,10 @@
+body {
+
+}
+.logo {
+     
+    background-image: url("https://m.media-amazon.com/images/I/21aT3w+yTEL._AC_UF1000,1000_QL80_.jpg"), url("https://cdn.mos.cms.futurecdn.net/Z7t7AD6Xtni6T9r2YiNuK.jpg");
+    background-repeat: no-repeat, no-repeat;
+    background-position: left bottom, center top;
+    background-size: auto, cover;
+}
